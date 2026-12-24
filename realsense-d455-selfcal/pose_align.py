@@ -1,4 +1,4 @@
-`#!/usr/bin/env python3
+#!/usr/bin/env python3
 """
 RealSense D455 — Object Pose Alignment Tool
 
