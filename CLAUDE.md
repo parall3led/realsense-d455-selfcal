@@ -35,4 +35,6 @@ New V2 maths needs real tests, using made-up depth images with a known answer.
 ## What counts as done
 - Say plainly if it was not run on a Mac with a D455. Nothing here can be proven without one.
 - End with what changed, which checks ran, and what was not tested.
-- Commits use the owner's git identity (parall3led), with no co-author trailers.
+- Commits are authored by the person you're working for, under their own GitHub account. Only Mark's go under parall3led.
+  Before your first commit, `gh api user --jq .login` shows whose session this is. Set `git config user.name` and `user.email` to match.
+  If you can't tell, ask. No co-author trailers.
